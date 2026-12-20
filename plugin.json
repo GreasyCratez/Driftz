@@ -1,0 +1,47 @@
+{
+  "name": "Driftz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "GFeM",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "Driftz",
+  "knobs": [
+    {
+      "parameter": 4,
+      "label": "Engine"
+    },
+    {
+      "parameter": 3,
+      "label": "FB"
+    },
+    {
+      "parameter": 2,
+      "label": "Mix"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 6,
+      "label": "Blur"
+    },
+    {
+      "parameter": 7,
+      "label": "Drift"
+    },
+    {
+      "parameter": 13,
+      "label": "Rev"
+    }
+  ],
+  "file32": "VST/driftz-arm32.so",
+  "file64": "VST/driftz-arm64.so",
+  "description": "Stereo drifting delays, diffuse halls and granular memory",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

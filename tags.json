@@ -1,0 +1,6 @@
+{
+  "schema": 1, "id": "driftz", "kind": "effect", "style": "delay", "family": "Delay",
+  "tags": ["multi-tap", "granular", "reverb", "reverse", "pedal-style", "ambient"],
+  "clap": ["audio-effect", "delay", "reverb", "stereo"],
+  "vst3": "Fx|Delay|Reverb"
+}
